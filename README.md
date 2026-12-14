@@ -77,3 +77,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-retail-realtime-api) | [README](https://github.com/simoouahbiGHALINOA/eco-retail-realtime-api#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-retail-realtime-api/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🛍️ Retail Realtime Api
+
+**About 🛒:** ECO-SYS Retail project focused on real-time API 📡 services, maintained in a dedicated repository.
+
+🔌 **Website:** [https://simoouahbighalinoa.github.io/eco-retail-realtime-api/](https://simoouahbighalinoa.github.io/eco-retail-realtime-api/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧆
+
+🦔 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
